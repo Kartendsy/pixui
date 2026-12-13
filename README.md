@@ -17,8 +17,3 @@ The version is computed from git tags. Tag `1.0.0` on `main` to release it, `./g
 ## Tokens
 
 `@{NAME}` markers in classes and resources are replaced at build time. `tokens.properties` declares them.
-# pixui
-# pixui
-# pixui
-# pixui
-# pixui
